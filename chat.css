@@ -1,0 +1,102 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+body{
+    background-image:  linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.chat-container{
+    width: 800px;
+    height: 600px;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px 0 rgb(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+header{
+     background: rgb(0, 0, 0, 0.1);
+     color:  #fff;
+     padding: 15px;
+     text-align: center;
+     text-shadow: 0 0 5px rgb(0, 0, 0, 0.5);;
+}
+.chat-box{
+    flex: 1;
+    overflow: auto;
+    padding: 15px;
+    background: transparent;
+
+}
+.message{
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 10px;
+    max-width: 80%;
+    line-height: 1.4;
+    box-shadow: 0 1px 3px rgb(0, 0, 0, 0.1) ;
+}
+
+.user-message{
+    background:rgb(0, 120, 255, 0.8)  ;
+    color: #fff;
+    align-self: flex-end;
+    margin-left: auto;
+
+}
+.bot-message{
+    background: rgb(225, 225, 255, 0.8) ;
+    color: #333;
+    align-self: flex-start;
+}
+.input-area{
+    display: flex;
+    padding: 10px;
+    background-color:rgb(0, 0, 0, 0.1) ;
+}
+#user-input{
+    flex: 1;
+    padding: 10px;
+    border: 1px solid rgb(225, 225, 225, 0.8);
+    background-color: white;
+    outline: none;
+    border-radius: 8px;
+}
+#sendbtn{
+    background: #007;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-left: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+#sendbtn:hover{
+    background: #005fcc;
+}
+#clearBtn {
+     background: #007;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-left: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+#clearbtn:hover{
+    background: #005fcc;
+}
